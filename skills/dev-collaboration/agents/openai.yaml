@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发协作指南"
+  short_description: "按协作模式、任务分支、身份登记和小步验证规则完成开发"
+  default_prompt: "使用 $dev-collaboration 按协作指南完成这次开发任务。"
